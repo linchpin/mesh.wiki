@@ -11,13 +11,13 @@ Filter the selectable layout templates within Mesh
 #### example: remove a template
 
 ```php
-    add_filter( 'mesh_section_templates', 'hatch_mesh_section_templates', 10, 1 );
+add_filter( 'mesh_section_templates', 'hatch_mesh_section_templates', 10, 1 );
 
-    function hatch_mesh_section_templates( $section_templates = array() ) {
-        unset( $section_templates[0] ); // remove the first element in our sections array and return
+function hatch_mesh_section_templates( $section_templates = array() ) {
+    unset( $section_templates[0] ); // remove the first element in our sections array and return
 
-        return $section_templates;
-    }
+    return $section_templates;
+}
 ```
 ### mesh_tabs
 Add custom tabs to the Mesh settings areas.``
