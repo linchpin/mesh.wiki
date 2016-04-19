@@ -29,6 +29,11 @@ Allow filtering of available css_mode options.
 
 `apply_filters( 'mesh_css_mode', $css_mode );`
 
+#### example: Add a custom option for css framework
+
+If you are familiar with [wp_enqueue_style](https://developer.wordpress.org/reference/functions/wp_enqueue_style/) you can simply select "Disable Mesh CSS" and enqueue your own styles to accomplish the same thing.
+
+Please note that this is only part of a larger example. There will be a larger example to enqueue the proper css as well. 
 
 ```php
 
