@@ -10,6 +10,7 @@ Filter the selectable layout templates within Mesh
 
 #### example: remove a template
 
+```php
     add_filter( 'mesh_section_templates', 'hatch_mesh_section_templates', 10, 1 );
 
     function hatch_mesh_section_templates( $section_templates = array() ) {
@@ -17,7 +18,7 @@ Filter the selectable layout templates within Mesh
 
         return $section_templates;
     }
-
+```
 ### mesh_tabs
 Add custom tabs to the Mesh settings areas.``
 
@@ -26,7 +27,26 @@ Add custom tabs to the Mesh settings areas.``
 ### mesh_css_mode
 Allow filtering of available css_mode options.
 
-`apply_filters( 'mesh_css_mode', $css_mode );` 
+`apply_filters( 'mesh_css_mode', $css_mode );`
+
+
+```php
+
+/* Defaults
+$css_mode = array(
+    array( 'label' => __( 'Use Mesh CSS', 'linchpin-mesh' ), 'value' => '' ),
+    array( 'label' => __( 'Disable Mesh CSS', 'linchpin-mesh' ), 'value' => 0 ),
+    array( 'label' => __( 'Use Foundation w/ my theme', 'linchpin-mesh' ), 'value' => 1 ),
+    array( 'label' => __( 'Use Bootstrap (coming soon)', 'linchpin-mesh' ), 'value' => 2 ),
+);
+*/
+
+add_filter( 'mesh_css_mode', 'hatch_mesh_css_mode', 10, 1 );
+
+function hatch_mesh_css_mode( $css_modes ) {
+    $css_modes[] = array( 'label' => __( 'My Custom CSS Framework', 'hatch' ), 'value' => (int) 1000 ),
+}
+```
 
 ### mesh_allowed_html
 Allow filtering of the approved html within tinymce.
