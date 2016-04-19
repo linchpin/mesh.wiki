@@ -5,6 +5,7 @@ Add your own custom CSS to columns/blocks within the post content editor
 
 ### mesh_section_templates
 Filter the selectable layout templates within Mesh
+
 `apply_filters( 'mesh_section_templates', $section_templates );`
 
 #### example: remove a template
