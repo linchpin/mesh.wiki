@@ -1,7 +1,22 @@
 ### mesh_content_css
-Add your own custom CSS to columns/blocks within the post content editor
+Add your own custom CSS to tinymce editor for columns/blocks.
+Keep in mind that if you are loading in an external responsive grid framework into the tinymce editor that it can sometimes have funky effects.
 
-`apply_filters( 'mesh_content_css', get_stylesheet_directory_uri() . '/css/admin-editor.css' , 'editor_path' ),`
+```php
+apply_filters( 'mesh_content_css', get_stylesheet_directory_uri() . '/css/admin-editor.css' , 'editor_path' ),
+```
+
+#### example: enqueue editor css
+
+```php
+
+add_filter( 'mesh_content_css', 'hatch_mesh_content_css' );
+
+function hatch_mesh_content_css( $editor_path ) {
+    // my themes stylesheet
+    return get_stylesheet_directory_uri() . '/css/hatch-admin-editor.css';
+}
+```
 
 ### mesh_section_templates
 Filter the selectable layout templates within Mesh
