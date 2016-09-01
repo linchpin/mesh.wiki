@@ -77,3 +77,25 @@ Allow filtering of the approved html within tinymce.
 Allow filtering of the available help pointers within the WordPress dashboard.
 
 `apply_filters( 'mesh_admin_pointers-' . $screen_id, array() );`
+
+# Added 1.1
+
+Within 1.1 powerful filter was added to disable automatic output of mesh sections after the loop. This is really useful if you have a complex page template and need to separate your sections from "The Loop"
+
+`apply_filters( 'mesh_loop_end`, $sections );`
+
+```
+add_filter( 'mesh_loop_end', hatch_mesh_loop_end' );
+
+function hatch_mesh_loop_end( $sections ) {
+    if( is_home() ) {
+        return '';
+    } else {
+        return $sections;
+    }
+}
+```
+
+If you want to hide mesh sections from automatically displaying on all pages you can do the following.
+
+`add_filter( 'mesh_loop_end', '__return_empty_string' );`
