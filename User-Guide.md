@@ -18,7 +18,7 @@ Table of Contents:
 
 Or
 
-* Download the latest plugin version from WordPress.org
+* Download the latest plugin version from [WordPress.org](https://wordpress.org/plugins/mesh/)
 * Click __Add New__ under Plugins in your WordPress install.
 * Click __Upload Plugin__ and select the zip file containing the plugin.
 
@@ -137,7 +137,7 @@ All Column content editors allow for the same features as the main WordPress Con
 
 __CSS Class__ allows you to add custom selectors for styling purposes.
 * Add a class to either a single Column or an entire Section.
-* This works really well with Jetpack’s Custom CSS feature!
+* This works really well with [Jetpack’s Custom CSS feature](https://jetpack.com/support/custom-css/)!
 
 __Collapse Padding__ will remove the space in-between each Column in a given Section.
 * Check off this option to apply per Section.
